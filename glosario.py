@@ -38,7 +38,7 @@ def glosario_inicial():
 
 
 
-def agregar_definicion_alumno():
+def definicion_django():
     """
     EJEMPLO: El alumno debe renombrar esta función y completar su término.
     """
@@ -50,7 +50,7 @@ def agregar_definicion_alumno():
 if __name__ == "__main__":
     mostrar_bienvenida()
     glosario_inicial()
-    agregar_definicion_alumno()
+    definicion_django()
     # El alumno debe agregar la llamada a su función aquí:
     # agregar_definicion_alumno()
     
