@@ -41,7 +41,7 @@ def agregar_definicion_alumno():
     """
     EJEMPLO: El alumno debe renombrar esta función y completar su término.
     """
-    termino = "ORM"  # Reemplazar con el término asignado o elegido
+    termino = "ORM" 
     definicion = "Object-Relational Mapping. Técnica para convertir datos entre sistemas incompatibles usando OOP."
     print(f"[NUEVO] {termino}: {definicion}")
 
