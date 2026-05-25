@@ -37,18 +37,18 @@ def glosario_inicial():
 # 3. Llámala dentro del bloque 'if __name__ == "__main__":'
 
 
-def definicionORM():
+def definicion_django():
     """
-    EJEMPLO: El alumno debe renombrar esta función y completar su término.
+    Definición del framework Django agregada por el alumno.
     """
-    termino = "ORM" 
-    definicion = "Object-Relational Mapping. Técnica para convertir datos entre sistemas incompatibles usando OOP."
-    print(f"[NUEVO] {termino}: {definicion}")
+    termino = "Django" 
+    definicion = "Framework web de alto nivel escrito en Python que fomenta el desarrollo rápido y el diseño limpio y pragmático."
+    print(f"-> [NUEVO] {termino}: {definicion}")
 
 
 if __name__ == "__main__":
     mostrar_bienvenida()
     glosario_inicial()
-    definicionORM()
+
     # El alumno debe agregar la llamada a su función aquí:
-    # agregar_definicion_alumno()
+    definicion_django()
