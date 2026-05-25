@@ -37,7 +37,7 @@ def glosario_inicial():
 # 3. Llámala dentro del bloque 'if __name__ == "__main__":'
 
 
-def agregar_definicion_alumno():
+def definicionORM():
     """
     EJEMPLO: El alumno debe renombrar esta función y completar su término.
     """
@@ -49,6 +49,6 @@ def agregar_definicion_alumno():
 if __name__ == "__main__":
     mostrar_bienvenida()
     glosario_inicial()
-
+    definicionORM()
     # El alumno debe agregar la llamada a su función aquí:
     # agregar_definicion_alumno()
